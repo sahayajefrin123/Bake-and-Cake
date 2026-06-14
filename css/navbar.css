@@ -1,0 +1,68 @@
+body{
+    margin:0px;
+    padding:0px;
+}
+header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0px 30px;
+    height: 65px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, .25);
+    background-color: white;
+    position: relative;
+}
+nav{
+    display: flex;
+    gap:25px;
+}
+a{
+    text-decoration: none;
+    color: palevioletred;
+    padding: 10px;
+    width: 80px;
+    text-align: center;
+}
+a:hover{
+    background-color: rgb(232, 23, 93);
+    color: white;
+    transition: .5s;
+    border-radius: 10px;
+}
+.logo img{
+    height: 100px;
+    width: 100px;
+    display: block;
+}
+.hero{
+    background-image: url(../Images/backgrd.png);
+    height: calc(100vh - 65px);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    display: flex;
+    align-items: center;
+}
+.hero-content{
+    margin-left: 80px;
+}
+.hero-content h2{
+    font-size: 75px;
+    color: palevioletred;
+    margin-bottom: 10px;
+}
+.hero-content p{
+    color: palevioletred;
+    line-height: 1.6;
+}
+.btn{
+    padding: 15px 30px;
+    background-color: palevioletred;
+    color: white;
+    border: none;
+    border-radius: 15px;
+    cursor: pointer;
+}
+.btn:hover{
+    background-color: rgb(232, 23, 93);
+}
